@@ -18,6 +18,19 @@ Käyttäjä selaa ratsastusretkiä (kesto, hinta, vaikeustaso), katsoo retken ti
 
 React Native ja Expo, React Navigation (bottom tabs + native stack), React Native Paper, Firebase Realtime Database ja Firebase Authentication, react-native-maps ja expo-location, Open-Meteo- ja OSRM-rajapinnat, expo-notifications, expo-calendar, expo-haptics ja react-native-calendars.
 
+## Asennus ja käynnistys
+
+Sovellus toimii Expo Go -sovelluksessa (Expo SDK 58).
+
+```sh
+npm install
+npx expo start
+```
+
+Ennen käynnistystä projektin juureen tarvitaan tiedosto `.env.local`, jossa on Firebase-asetukset (katso alla). Avaa sovellus skannaamalla QR-koodi Expo Go -sovelluksella.
+
+Kartta näyttää ajoreitin tallille vain, jos sijaintilupa annetaan. Muistutusilmoitus tulee vuorokautta ennen retkeä, ja se vaatii ilmoitusluvan.
+
 ## Firebase-asetukset
 
 Sovellus käyttää Firebase Realtime Databasea ja anonyymiä kirjautumista (Firebase Authentication). Asetukset luetaan ympäristömuuttujista tiedostosta `.env.local`, jota ei viedä versionhallintaan:
