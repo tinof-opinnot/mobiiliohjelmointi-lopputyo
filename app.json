@@ -20,6 +20,19 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "plugins": []
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Sijaintia käytetään oman sijaintisi näyttämiseen kartalla ja ajoreitin laskemiseen tallille."
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Kalenteria käytetään varattujen retkien lisäämiseen kalenteriisi."
+        }
+      ]
+    ]
   }
 }
