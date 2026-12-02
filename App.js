@@ -5,6 +5,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { PaperProvider } from 'react-native-paper';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import './src/calendarLocale';
 import { navigationTheme, theme } from './src/theme';
 import RideListScreen from './src/screens/RideListScreen';
 import RideDetailScreen from './src/screens/RideDetailScreen';
